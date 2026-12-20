@@ -13,11 +13,12 @@
 ## Start building
 
 - **Docs:** [docs.oriden.xyz](https://docs.oriden.xyz/)
-- **npm:** `npm i @gullylabs/id`
-- **npm:** `@gullylabs/wallet`, publishing soon
-- **npm:** `create-gully-app`, publishing soon
-- **npm organisation:** [@oriden](https://www.npmjs.com/org/oriden), packages publishing soon
-- **Agent skill:** `npx skills add gullyid.xyz` ([how](https://docs.oriden.xyz/ai-agents))
+- **npm:** `npm i @oriden/sdk`
+- **npm:** `npm i @oriden/wallet`
+- **npm:** `npm i @oriden/authjs`
+- **npm:** `create-oriden-app`, publishing soon
+- **npm organisation:** [@oriden](https://www.npmjs.com/org/oriden)
+- **Agent skill:** `npx skills add docs.oriden.xyz` ([how](https://docs.oriden.xyz/ai-agents))
 
 ---
 
